@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="o valor de uma compra"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 10:10:17 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTExOzIwMjYtMDQtMTU7IjA4OjAwOjU0ICI7MjI5Mg=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTExOzIwMjYtMDQtMTU7IjEwOjEwOjE3ICI7MTsyMzkz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valor" type="Real" array="False" size=""/>
+            <declare name="compra" type="Real" array="False" size=""/>
+            <declare name="desconto" type="Real" array="False" size=""/>
+            <output expression="&quot;Qual o valor da compra&quot;" newline="True"/>
+            <input variable="valor"/>
+            <assign variable="desconto" expression="valor * 0.02"/>
+            <assign variable="compra" expression="valor - desconto"/>
+            <if expression="valor &gt;= 150">
+                <then>
+                    <output expression="&quot;o valor do desconto &quot;&amp;desconto&amp;&quot; e o valor total &quot;&amp;compra&amp;&quot;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;O valor da compra sem desconto &#233; &quot;&amp;compra&amp;&quot;&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
