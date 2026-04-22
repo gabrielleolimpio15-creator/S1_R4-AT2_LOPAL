@@ -1,14 +1,11 @@
-let valor =Number (prompt("Escreva um valor da compra"));
-let compra =valor * 0.02
-let final =valor - desconto
+let altura = Number (prompt("Digite a sua sen altura:"));
 
-if (isNaN(valor)){
-    alert (`Você não digitou um número`);
-}else {
-     if (valor>=150){
-        alert (`o valor com desconto de 2% é ${compra}`);
-     }else {
-        alert (`o valor da compra é ${final}`);
-   }
-
+if (isNaN(altura)) {
+    alert("Valor inválido,por favor digite um numero válido.")
+} else {
+    if (altura <=1.40) {
+        alert("Você pode entrar no brinquedo")
+    } else {
+        alert("Você não pode entrar no brinquedo")
+    }
 }
